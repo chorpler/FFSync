@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" id="digital-book">
+  <defs>
+    <linearGradient id="a" x1="32" x2="32" y1="49" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#002237"/>
+      <stop offset="1" stop-color="#003352"/>
+    </linearGradient>
+    <linearGradient id="b" x1="32" x2="32" y1="45" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d6d6d6"/>
+      <stop offset="1" stop-color="#a1a1a1"/>
+    </linearGradient>
+    <linearGradient id="c" x1="32" x2="32" y1="17" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e4991f"/>
+      <stop offset="1" stop-color="#d4651c"/>
+    </linearGradient>
+    <linearGradient id="d" x1="22" x2="22" y1="17" y2="32" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.675756, 0, 0, 0.675756, 30.239231, 5.511775)">
+      <stop offset="0" stop-color="#137dbf"/>
+      <stop offset="1" stop-color="#02476c"/>
+    </linearGradient>
+    <linearGradient id="e" x1="40.5" x2="40.5" y1="17" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc033"/>
+      <stop offset="1" stop-color="#ef8e2e"/>
+    </linearGradient>
+    <linearGradient id="f" x1="36" x2="44" y1="34" y2="34" href="#a" gradientTransform="matrix(1, 0, 0, 1, -17.446293, -1.22957)"/>
+    <linearGradient id="g" x1="36" x2="41" y1="30" y2="30" href="#a" gradientTransform="matrix(1, 0, 0, 1, -17.446293, -1.22957)"/>
+    <linearGradient id="h" x1="36" x2="44" y1="26" y2="26" href="#a" gradientTransform="matrix(1, 0, 0, 1, -17.446293, -1.22957)"/>
+  </defs>
+  <g>
+    <path fill="url(#a)" d="M52 11H12a5 5 0 0 0-5 5v32a1 1 0 0 0 1 1h48a1 1 0 0 0 1-1V16a5 5 0 0 0-5-5Z"/>
+    <path fill="url(#b)" d="M60 45H39a1 1 0 0 0-1 1v1H26v-1a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v4a3 3 0 0 0 3 3h52a3 3 0 0 0 3-3v-4a1 1 0 0 0-1-1Z"/>
+    <path fill="url(#c)" d="M49 18v21a1 1 0 0 1-1 1h-7.53a18.24 18.24 0 0 0-8.07 1.91 1 1 0 0 1-.85 0 18.14 18.14 0 0 0-8-1.89H16a1 1 0 0 1-1-1V18a1 1 0 0 1 1-1c7.54 0 7.74 0 9 .06a20 20 0 0 1 7 1.84 20 20 0 0 1 8.47-1.9H48a1 1 0 0 1 1 1Z"/>
+    <path fill="url(#e)" d="M48 17h-7.53A20 20 0 0 0 32 18.9V42a1.11 1.11 0 0 0 .4-.09h.05a18.14 18.14 0 0 1 8-1.89H48a1 1 0 0 0 1-1V18a1 1 0 0 0-1-1Z"/>
+    <path fill="url(#d)" d="M 47.094 16.998 L 47.132 26.46 C 47.131 26.962 46.601 27.288 46.152 27.062 L 45.105 26.541 L 44.058 27.062 C 43.609 27.288 43.08 26.962 43.078 26.46 L 43.078 17 L 47.094 16.998 Z" style=""/>
+    <path fill="url(#f)" d="M 18.554 31.77 L 26.554 31.77 L 26.554 33.77 L 18.554 33.77 L 18.554 31.77 Z"/>
+    <path fill="url(#g)" d="M 18.554 27.77 L 23.554 27.77 L 23.554 29.77 L 18.554 29.77 L 18.554 27.77 Z"/>
+    <path fill="url(#h)" d="M 18.554 23.77 L 26.554 23.77 L 26.554 25.77 L 18.554 25.77 L 18.554 23.77 Z"/>
+    <g transform="matrix(1, 0, 0, 1, -1.086, 0.058)">
+      <path d="M 31.388 28.278 L 40.551 28.278 L 40.551 25.793 L 45.65 29.691 L 31.35 29.691 L 31.388 28.278 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke-width: 1; transform-origin: 38.462px 28.893px; fill: rgb(6, 10, 140);" transform="matrix(0, -1, 1, 0, -0.000001, -0.000001)"/>
+      <path d="M 34.442 28.202 L 43.605 28.202 L 43.605 25.717 L 48.704 29.615 L 34.404 29.615 L 34.442 28.202 Z" style="stroke-linecap: round; stroke-linejoin: round; stroke-width: 1; transform-origin: 41.516px 28.817px; fill: rgb(6, 10, 140);" transform="matrix(0, 1, -1, 0, 0.000002, -0.000004)"/>
+    </g>
+  </g>
+</svg>
