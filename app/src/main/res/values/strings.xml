@@ -7,6 +7,20 @@
     <string name="next">Next</string>
     <string name="previous">Previous</string>
 
+    <string name="book_cover">Book Cover</string>
+    <string name="book_title">Title or Filename</string>
+<!--    <string name="local_path">local path or url</string>-->
+    <string name="local_path">local/path or url</string>
+    <string name="toggle_layout">Toggle Layout</string>
+    <string name="description_download_button">Download button</string>
+    <string name="label_library_fragment">Library</string>
+
+    <string-array name="sort_options">
+        <item>Sort: Default</item>
+        <item>Sort: Title</item>
+        <item>Sort: Date</item>
+    </string-array>
+
     <string name="lorem_ipsum">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
         volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus

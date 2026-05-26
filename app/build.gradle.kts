@@ -80,6 +80,8 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:5.3.2")
 //    implementation(libs.okhttp)
     implementation("com.squareup.retrofit2:retrofit:3.0.0")
+    implementation("io.coil-kt.coil3:coil-compose:3.4.0")
+    implementation("io.coil-kt.coil3:coil-network-okhttp:3.4.0")
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
